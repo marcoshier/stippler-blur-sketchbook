@@ -17,8 +17,11 @@ dependencies {
     implementation(openrndr.dialogs)
     implementation(openrndr.orextensions)
 
+    implementation(orx.gui)
+    implementation(orx.parameters)
     implementation(orx.bundles.basic)
     implementation(orx.olive)
+    implementation(orx.poisson.fill)
 
     implementation(libs.kotlinx.coroutines.core)
     implementation(libs.kotlinx.serialization.core)
